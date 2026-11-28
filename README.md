@@ -11,4 +11,4 @@ Gosto de construir ferramentas que resolvem problemas reais: assistentes com IA,
 Python · JavaScript · Node.js · Supabase/PostgreSQL · Git · APIs de IA (Ollama, Grok)
 
 ### 📫 Contato
-kevenhenrique730@gmail.com
+kevenhenrique730@gmail.com · [LinkedIn](https://www.linkedin.com/in/keven-henrique-sabino-a33b863aa/)
